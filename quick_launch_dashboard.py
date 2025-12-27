@@ -36,12 +36,12 @@ def search():
 def chat_with_ai():
 	
 	urls= {
-	"GPT-4" : "https://chatgpt.com/",
-	"Gemini 2.5 Pro" : "https://aistudio.google.com/prompts/new_chat",
+	"GPT-5.2" : "https://chatgpt.com/",
+	"Gemini 3.0 Pro" : "https://gemini.google.com/app?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_source=google&utm_medium=paid-media&utm_medium=cpc&utm_campaign=bkws&utm_campaign=2024enIN_gemfeb&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20357620749&gbraid=0AAAAApk5BhlmvS1Tj43zYtuDH9-U3_fkE&gclid=Cj0KCQiApL7KBhC7ARIsAD2Xq3CIe2jmfQhzerl0cGqwLYpv1s5K_UuRJBbEJoyjzZ28JLZhIiqst5waAqBYEALw_wcB",
 	"Llama 3.1" : "https://www.meta.ai/",
 	"Mistral Ai" : "https://chat.mistral.ai/chat?q=",
 	"Perplexity" : "https://www.perplexity.ai/",
-	"Qwen 2.5-Max" : "https://chat.qwen.ai/c/guest"
+	"Qwen-3 Max" : "https://chat.qwen.ai/?gad_source=1&gad_campaignid=22335064019&gbraid=0AAAAArCLQ6uwQuTNl9O1cZvaj253ATP42&gclid=Cj0KCQiApL7KBhC7ARIsAD2Xq3CW5HLqnD7imI_xqWC4B4CQYQWmp-FEd8p2IexF1Lvc8Rc_k4Y3Ks8aAol5EALw_wcB"
 	}
 	
 	if models.get() in urls:
@@ -106,7 +106,7 @@ variable.set("Choose Model")
 frame_2 = Frame(window,  bg="black")
 frame_2.pack(pady=20)
 
-models = ttk.Combobox(frame_2, textvariable=variable,  values=["GPT-4", "Gemini 2.5 Pro", "Llama 3.1", "Mistral Ai", "Perplexity",  "Qwen 2.5-Max"], state="readonly")
+models = ttk.Combobox(frame_2, textvariable=variable,  values=["GPT-5.2", "Gemini 3.0 Pro", "Llama 3.1", "Mistral Ai", "Perplexity",  "Qwen-3 Max"], state="readonly")
 models.grid(row=0, column=0)
 models.bind("<<ComboboxSelected>>", model_selected)
 
